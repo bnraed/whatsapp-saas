@@ -1,0 +1,39 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon --watch src --exec ts-node src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/helmet": "^13.0.1",
+    "@fastify/multipart": "^9.0.3",
+    "@fastify/rate-limit": "^10.3.0",
+    "axios": "^1.11.0",
+    "bcrypt": "^6.0.0",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.1",
+    "exceljs": "^4.4.0",
+    "fastify": "^5.4.0",
+    "fastify-helmet": "^7.0.1",
+    "fastify-rate-limit": "^5.8.0",
+    "jsonwebtoken": "^9.0.2",
+    "libphonenumber-js": "^1.12.12",
+    "mongoose": "^8.17.0"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/bcrypt": "^6.0.0",
+    "@types/csv-parse": "^1.1.12",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.2.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
